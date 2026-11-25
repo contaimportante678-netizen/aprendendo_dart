@@ -1,4 +1,21 @@
+//OQ E CADA COISA NESSA DESGRACA QUE PARECE O C
 
+
+
+
+
+
+
+
+
+
+
+
+//PRINCIPAIS CODIGOS COM DART
+
+
+//a sintaxe de inicio de codigo é um void e fecha todo o codigo
+void main() {
 
 //falar nome
 
@@ -58,4 +75,38 @@ int somar (int a, int b) => a + b;
 
 void main () {
     print(somar(4,6));
+}
+
+
+//classes e objetos
+
+Class Produto{
+    String nome;
+    double preco;
+
+    Produto(this.nome, this.preco);
+
+    void descrever () {
+        print('$nome - R/$ ${preco.toStringAsFixed(2)}');
+    }
+
+Void main() {
+    var item = Produto('Teclado', 120.00);
+    item.descrever();
+}
+
+}
+
+//codigo assincrono, para rewuisicao de rede que leva tempo pra carregar, future, async, await
+
+Future<String> buscarDados() async {
+    await Future.delayed(Duration(seconds: 1));
+    return 'Dados carregados';
+}
+
+void main() async {
+    String resultado = await buscarDados();
+    print(resultado);
+}
+
 }
